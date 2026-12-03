@@ -4,9 +4,9 @@
 
 旺康堂微信小程序的管理前端。在后台可以维护商品分类、商品规格和门店资料，也可以整理小程序用到的公告与资质展示。本仓库用 Vue 3、TypeScript、Vite 和 Element Plus 编写。
 
-[📦 跟着查库存](#走一遍门店库存) · [🔎 对照两家门店](#用两家测试门店核对库存)
+[📦 查库存](#走一遍门店库存) · [🔎 对照门店](#用两家测试门店核对库存)
 
-[项目网站](https://huahua-technophile.github.io/WangKangTangAdmin/) · [🧰 本机运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/WangKangTang)
+[项目页](https://huahua-technophile.github.io/WangKangTangAdmin/) · [🧰 运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/WangKangTang)
 
 > [!TIP]
 > 用一款已有两个规格的测试商品练习更容易查错。换门店时留意接口有没有返回这两个 SKU，再决定是否保存。下面的流程图标出了核对点。
