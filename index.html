@@ -3,66 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>旺康堂后台管理端</title>
-  <meta name="description" content="WangKangTangAdmin 是旺康堂药店小程序的后台前端源码，使用 Vue 3、TypeScript 和 Vite。">
+  <title>旺康堂后台管理 · WangKangTangAdmin</title>
+  <meta name="description" content="旺康堂微信小程序的管理前端。沿着商品规格、门店库存、公告和资质的源码，了解各个模块和本地运行条件。">
   <link rel="canonical" href="https://huahua-technophile.github.io/WangKangTangAdmin/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="旺康堂后台管理端">
-  <meta property="og:description" content="WangKangTangAdmin 是旺康堂药店小程序的后台前端源码，使用 Vue 3、TypeScript 和 Vite。">
-  <meta property="og:url" content="https://huahua-technophile.github.io/WangKangTangAdmin/">
   <meta property="og:locale" content="zh_CN">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="旺康堂后台管理端">
-  <meta name="twitter:description" content="WangKangTangAdmin 是旺康堂药店小程序的后台前端源码，使用 Vue 3、TypeScript 和 Vite。">
-  <style>
-    :root { --accent: #075e59; --tint: #e1f2ee; --surface: #f5fbf9; }
-    :root { color-scheme: light; font-family: system-ui, 'Microsoft YaHei', sans-serif; line-height: 1.65; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--surface); color: #191b26; }
-a { color: var(--accent); text-underline-offset: .2em; }
-a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-.skip { position: absolute; top: .6rem; left: .6rem; padding: .65rem; background: white; transform: translateY(-150%); }
-.skip:focus { transform: none; }
-.shell { width: min(64rem, calc(100% - 2.5rem)); margin-inline: auto; }
-.top { padding: 1rem 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .3rem 1rem; font-size: .91rem; }
-.top a { display: inline-flex; align-items: center; min-height: 2.75rem; }
-.category { margin: 0; color: var(--accent); font-weight: 700; }
-.hero { background: var(--tint); border-radius: clamp(1rem, 3vw, 2.4rem); border: 1px solid color-mix(in srgb, var(--accent) 17%, transparent); padding: clamp(1.4rem, 6.5vw, 5rem); }
-h1 { margin: 0; color: #191b26; font-size: clamp(2.2rem, 7vw, 4.75rem); line-height: 1.13; letter-spacing: -.04em; overflow-wrap: anywhere; }
-.lede { max-width: 39em; margin: 1.15rem 0 0; font-size: clamp(1rem, 2vw, 1.25rem); }
-.actions { display: flex; flex-wrap: wrap; gap: .45rem 1rem; align-items: center; margin-top: 1.5rem; }
-.actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
-.button { padding: .48rem .94rem; background: var(--accent); color: white; border-radius: .55rem; font-weight: 650; text-decoration: none; }
-.button:hover { text-decoration: underline; }
-.details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin: 1rem 0; }
-article { background: white; border: 1px solid #dde0e7; border-radius: 1rem; padding: clamp(1rem, 2.7vw, 1.75rem); }
-h2 { font-size: 1.17rem; margin: 0 0 .4rem; line-height: 1.45; }
-article p { margin: 0; color: #3c4150; }
-footer { color: #454a58; padding: .6rem 0 2rem; font-size: .92rem; }
-footer a { display: inline-flex; align-items: center; min-height: 2.75rem; margin-right: .8rem; }
-@media (max-width: 40rem) { .details { grid-template-columns: 1fr; } }
-  </style>
+  <meta property="og:title" content="旺康堂后台管理 · WangKangTangAdmin">
+  <meta property="og:description" content="从商品规格到门店库存，查看旺康堂小程序管理前端的页面结构与运行说明。">
+  <meta property="og:url" content="https://huahua-technophile.github.io/WangKangTangAdmin/">
+  <meta property="og:image" content="https://huahua-technophile.github.io/WangKangTangAdmin/assets/banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="旺康堂后台管理项目名称与生成的库存工作台插图">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <a class="skip" href="#content">跳到项目介绍</a>
-  <header class="shell top">
-    <p class="category">Vue 3 管理界面</p>
-    <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin">GitHub 仓库</a>
-  </header>
-  <main class="shell" id="content" tabindex="-1">
-    <section class="hero" aria-labelledby="title">
-      <h1 id="title">旺康堂后台管理端</h1>
-      <p class="lede">WangKangTangAdmin 是旺康堂药店小程序的后台前端源码，使用 Vue 3、TypeScript 和 Vite。</p>
-      <nav class="actions" aria-label="项目链接">
-        <a class="button" href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/blob/main/README.md">查看 README</a>
-        <a href="https://github.com/HuaHua-Technophile/WangKangTang">小程序源码</a>
+<body id="top">
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="site-header">
+    <div class="frame navigation">
+      <a class="brand" href="#top"><span class="sigil" aria-hidden="true">旺</span><span>旺康堂后台管理</span></a>
+      <nav aria-label="页面导航">
+        <a href="#modules">源码导览</a>
+        <a href="#run">本地运行</a>
+        <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin">GitHub</a>
       </nav>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="title">
+      <div class="frame hero-grid">
+        <div class="hero-copy">
+          <p class="product-name" lang="en">WangKangTangAdmin</p>
+          <h1 id="title">旺康堂<br>后台管理</h1>
+          <p class="intro">旺康堂小程序的管理前端。从商品列表打开库存，可以按门店查看并调整各规格的库存。门店资料、公告和资质各有独立页面。</p>
+          <div class="actions">
+            <a class="primary" href="#modules">看源码导览</a>
+            <a class="quiet" href="https://github.com/HuaHua-Technophile/WangKangTang">小程序源码 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/workbench.jpg" width="1400" height="933" fetchpriority="high" alt="纸质索引盒分放绿色与奶白色的空白卡片，前方是一块空白夹板">
+          <figcaption>生成插图 · 库存工作台</figcaption>
+        </figure>
+      </div>
     </section>
-    <section class="details" aria-label="项目详情">
-      <article><h2>后台前端</h2><p>源码包含登录页、管理布局与业务视图，并将接口调用集中在 API 模块。</p></article>
-      <article><h2>本地开发</h2><p>README 记录 pnpm 安装、启动和构建命令。业务数据需要有权使用的后端环境。</p></article>
+
+    <section id="modules" class="section frame" aria-labelledby="modules-title">
+      <div class="section-title">
+        <h2 id="modules-title">后台源码从哪读</h2>
+        <p>先按业务找页面，再顺着请求查看接口。</p>
+      </div>
+      <div class="index">
+        <article>
+          <p class="index-label">商品与库存</p>
+          <h3>选门店，再看各规格库存</h3>
+          <p>商品列表按分类等条件筛选。打开列表中的「库存」，选择门店后可查看和调整各规格的数量。</p>
+          <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/blob/main/src/views/layout/product/product/index.vue">商品与库存页面 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="index-label">门店与小程序</p>
+          <h3>店铺资料和公告分开维护</h3>
+          <p>门店资料放在门店模块。小程序公告、资质和广告各有对应视图。</p>
+          <div class="link-group">
+            <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/blob/main/src/views/layout/store/index.vue">门店页面 <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/tree/main/src/views/layout/wxapp">小程序配置 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article>
+          <p class="index-label">入口与权限</p>
+          <h3>登录后加载菜单</h3>
+          <p>前端根据接口返回的路由配置组织菜单，并将相应视图挂到后台布局里。</p>
+          <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/blob/main/src/router/router.ts">路由入口 <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <p class="scope">订单、退货、监控和独立的推荐商品列表目前为占位视图。</p>
+    </section>
+
+    <section id="run" class="run" aria-labelledby="run-title">
+      <div class="frame run-layout">
+        <div>
+          <h2 id="run-title">在本机查看前端</h2>
+          <p>用项目 README 的命令安装依赖并启动 Vite。需要登录或查看业务数据时，使用有权访问的测试接口和测试账号。</p>
+        </div>
+        <a class="primary" href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/blob/main/README.md#在本机运行">查看运行说明 <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
-  <footer class="shell"><p>此页面用于介绍项目源码。</p></footer>
+
+  <footer class="frame site-footer">
+    <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin">WangKangTangAdmin</a>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
 </body>
 </html>

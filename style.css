@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light;
+  --ink: #202923;
+  --text: #414c43;
+  --pine: #19382d;
+  --green: #215641;
+  --paper: #f6f4e9;
+  --linen: #ede9d7;
+  --line: #c4c6b5;
+  font-family: system-ui, -apple-system, "Microsoft YaHei UI", "PingFang SC", sans-serif;
+  line-height: 1.67;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+a { color: var(--green); text-decoration-thickness: .08em; text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible { outline: 3px solid #a24e2d; outline-offset: 4px; }
+main:focus { outline: none; }
+img { display: block; max-inline-size: 100%; block-size: auto; }
+p, h1, h2, h3, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.19; overflow-wrap: anywhere; }
+.frame { inline-size: min(100% - 3rem, 76rem); margin-inline: auto; }
+.skip { position: fixed; z-index: 3; inset: .75rem auto auto .75rem; padding: .55rem 1rem; background: #fff; transform: translateY(-180%); }
+.skip:focus { transform: none; }
+.site-header { background: var(--pine); color: #fff9e9; }
+.navigation { min-block-size: 4.6rem; display: flex; align-items: center; justify-content: space-between; gap: .8rem 1.5rem; }
+.brand { display: inline-flex; align-items: center; gap: .68rem; font-weight: 650; font-size: 1rem; text-decoration: none; }
+.sigil { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border: 1px solid #e0cd98; border-radius: .28rem .28rem .65rem .28rem; color: #f8e5b3; font-family: "Songti SC", SimSun, serif; }
+.site-header a { color: inherit; min-block-size: 2.75rem; }
+.site-header a:focus-visible { outline-color: #e4c681; }
+.navigation nav { display: flex; flex-wrap: wrap; gap: .25rem 1.55rem; }
+.navigation nav a { display: flex; align-items: center; font-size: .91rem; text-decoration: none; }
+.navigation nav a:hover { text-decoration: underline; }
+.hero { background: #eceddf; border-bottom: 1px solid var(--line); }
+.hero-grid { display: grid; grid-template-columns: minmax(15rem,.83fr) minmax(0,1.17fr); align-items: center; gap: clamp(2rem,5vw,5rem); padding-block: clamp(3.2rem,7vw,6.4rem) clamp(2.75rem,5.4vw,5.05rem); }
+.product-name { font: 600 clamp(.76rem,1.2vw,.96rem)/1.4 ui-monospace, Consolas, monospace; color: var(--green); letter-spacing: .01em; overflow-wrap: anywhere; }
+h1 { font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif; font-size: clamp(3.4rem,7vw,6.45rem); letter-spacing: -.055em; line-height: .99; margin-block: .9rem 1.48rem; }
+.intro { max-inline-size: 32em; color: var(--text); font-size: clamp(1rem,1.52vw,1.2rem); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.2rem; margin-top: 1.55rem; }
+.primary { display: inline-flex; min-block-size: 2.9rem; align-items: center; gap: .42em; justify-content: center; background: var(--pine); color: #fffaf0; padding: .55rem .95rem; font-weight: 650; text-decoration: none; border-radius: .24rem; }
+.primary:hover { background: #276044; text-decoration: underline; }
+.quiet, .index a { display: inline-flex; align-items: center; gap: .35em; min-block-size: 2.75rem; font-weight: 650; }
+.hero-art { position: relative; }
+.hero-art img { inline-size: 100%; aspect-ratio: 1.39; object-fit: cover; border: .46rem solid #f9f7ed; box-shadow: .7rem .9rem 0 #d2d4bf; }
+.hero-art figcaption { color: #455843; font-size: .78rem; text-align: right; margin-top: 1.3rem; }
+.section { padding-block: clamp(3rem,7vw,6.1rem); }
+.section-title { display: flex; justify-content: space-between; gap: 1rem 1.5rem; flex-wrap: wrap; align-items: baseline; margin-bottom: 1.7rem; }
+h2 { font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif; font-size: clamp(1.95rem,4.1vw,3.38rem); letter-spacing: -.025em; }
+.section-title p, .index article p:not(.index-label), .scope, .run p { color: var(--text); }
+.index { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border: 1px solid var(--line); background: #fcfaef; }
+.index article { padding: clamp(1rem,2.6vw,2.05rem); }
+.index article + article { border-inline-start: 1px solid var(--line); }
+.index-label { display: inline-block; background: #e7e9d8; font-size: .82rem; font-weight: 650; color: var(--green); padding: .14rem .62rem; border-radius: .3rem .3rem 0 0; }
+.index h3 { font-size: clamp(1.17rem,1.8vw,1.5rem); margin: .9rem 0 .55rem; }
+.index a { margin-top: .48rem; font-size: .88rem; }
+.link-group { display: flex; flex-wrap: wrap; gap: 0 .7rem; }
+.scope { border-inline-start: .24rem solid #9a6844; background: #eeebdc; padding: .74rem 1rem; margin-top: 1rem; }
+.run { background: #e5e9d7; border-block: 1px solid var(--line); }
+.run-layout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.3rem 2rem; padding-block: clamp(2.7rem,6vw,4.7rem); }
+.run p { margin-top: .7rem; max-inline-size: 44rem; }
+.site-footer { min-block-size: 5.2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .2rem 1.25rem; padding-block: .75rem; font-size: .9rem; }
+.site-footer a { display: inline-flex; align-items: center; min-block-size: 2.75rem; overflow-wrap: anywhere; }
+@media (max-width: 50rem) {
+  .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-art { margin-inline-end: .75rem; }
+  .index { grid-template-columns: 1fr; }
+  .index article + article { border-inline-start: 0; border-top: 1px solid var(--line); }
+}
+@media (max-width: 32rem) {
+  .frame { inline-size: calc(100% - 2rem); }
+  .navigation { flex-direction: column; align-items: start; gap: 0; padding-block: .48rem; }
+  .navigation nav { gap: .2rem 1.15rem; }
+  .hero-grid { padding-top: 2.5rem; }
+  .hero-art img { border-width: .3rem; box-shadow: .43rem .58rem 0 #d2d4bf; }
+  .section-title { gap: .45rem; }
+  h1 { letter-spacing: -.035em; }
+}
