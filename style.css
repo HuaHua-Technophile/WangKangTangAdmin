@@ -37,6 +37,7 @@ h1, h2, h3 { line-height: 1.19; overflow-wrap: anywhere; }
 h1 { font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif; font-size: clamp(3.4rem,7vw,6.45rem); letter-spacing: -.055em; line-height: .99; margin-block: .9rem 1.48rem; }
 .intro { max-inline-size: 32em; color: var(--text); font-size: clamp(1rem,1.52vw,1.2rem); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.2rem; margin-top: 1.55rem; }
+.hero-note { margin-top: .7rem; font-size: .83rem; color: var(--text); }
 .primary { display: inline-flex; min-block-size: 2.9rem; align-items: center; gap: .42em; justify-content: center; background: var(--pine); color: #fffaf0; padding: .55rem .95rem; font-weight: 650; text-decoration: none; border-radius: .24rem; }
 .primary:hover { background: #276044; text-decoration: underline; }
 .quiet, .index a { display: inline-flex; align-items: center; gap: .35em; min-block-size: 2.75rem; font-weight: 650; }
@@ -44,6 +45,14 @@ h1 { font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif; font-size: cl
 .hero-art img { inline-size: 100%; aspect-ratio: 1.39; object-fit: cover; border: .46rem solid #f9f7ed; box-shadow: .7rem .9rem 0 #d2d4bf; }
 .hero-art figcaption { color: #455843; font-size: .78rem; text-align: right; margin-top: 1.3rem; }
 .section { padding-block: clamp(3rem,7vw,6.1rem); }
+.inventory { background: #e5e9d7; border-block-end: 1px solid var(--line); }
+.stock-steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem 2rem; margin: 0; padding-inline-start: 1.4rem; }
+.stock-steps li { padding: .85rem 0 .4rem; border-top: 1px solid var(--line); }
+.stock-steps li::marker { color: var(--green); font-weight: 700; }
+.stock-steps h3 { margin-bottom: .45rem; }
+.stock-steps p { color: var(--text); }
+.stock-links { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.35rem; margin-top: 1.35rem; }
+.stock-links a { display: inline-flex; align-items: center; gap: .2em; min-block-size: 2.75rem; font-weight: 650; }
 .section-title { display: flex; justify-content: space-between; gap: 1rem 1.5rem; flex-wrap: wrap; align-items: baseline; margin-bottom: 1.7rem; }
 h2 { font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif; font-size: clamp(1.95rem,4.1vw,3.38rem); letter-spacing: -.025em; }
 .section-title p, .index article p:not(.index-label), .scope, .run p { color: var(--text); }
@@ -58,12 +67,18 @@ h2 { font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif; font-size: cl
 .run { background: #e5e9d7; border-block: 1px solid var(--line); }
 .run-layout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.3rem 2rem; padding-block: clamp(2.7rem,6vw,4.7rem); }
 .run p { margin-top: .7rem; max-inline-size: 44rem; }
+.run-answers { flex: 1 1 100%; max-inline-size: 44rem; }
+.run-answers details { border-top: 1px solid var(--line); }
+.run-answers details:last-child { border-bottom: 1px solid var(--line); }
+.run-answers summary { cursor: pointer; min-block-size: 2.75rem; padding: .55rem .1rem; font-weight: 650; }
+.run-answers summary:focus-visible { outline: 3px solid #a24e2d; outline-offset: 3px; }
+.run-answers p { margin: 0 0 .85rem; }
 .site-footer { min-block-size: 5.2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .2rem 1.25rem; padding-block: .75rem; font-size: .9rem; }
 .site-footer a { display: inline-flex; align-items: center; min-block-size: 2.75rem; overflow-wrap: anywhere; }
 @media (max-width: 50rem) {
   .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
   .hero-art { margin-inline-end: .75rem; }
-  .index { grid-template-columns: 1fr; }
+  .index, .stock-steps { grid-template-columns: 1fr; }
   .index article + article { border-inline-start: 0; border-top: 1px solid var(--line); }
 }
 @media (max-width: 32rem) {

@@ -25,6 +25,7 @@
     <div class="frame navigation">
       <a class="brand" href="#top"><span class="sigil" aria-hidden="true">旺</span><span>旺康堂后台管理</span></a>
       <nav aria-label="页面导航">
+        <a href="#inventory">库存流程</a>
         <a href="#modules">源码导览</a>
         <a href="#run">本地运行</a>
         <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin">GitHub</a>
@@ -40,14 +41,42 @@
           <h1 id="title">旺康堂<br>后台管理</h1>
           <p class="intro">旺康堂小程序的管理前端。从商品列表打开库存，可以按门店查看并调整各规格的库存。门店资料、公告和资质各有独立页面。</p>
           <div class="actions">
-            <a class="primary" href="#modules">看源码导览</a>
+            <a class="primary" href="#inventory">看门店库存流程</a>
             <a class="quiet" href="https://github.com/HuaHua-Technophile/WangKangTang">小程序源码 <span aria-hidden="true">↗</span></a>
           </div>
+          <p class="hero-note">项目介绍页。登录和业务功能请在授权测试环境中查看。</p>
         </div>
         <figure class="hero-art">
           <img src="assets/workbench.jpg" width="1400" height="933" fetchpriority="high" alt="纸质索引盒分放绿色与奶白色的空白卡片，前方是一块空白夹板">
           <figcaption>生成插图 · 库存工作台</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section id="inventory" class="inventory" aria-labelledby="inventory-title">
+      <div class="section frame">
+        <div class="section-title">
+          <h2 id="inventory-title">走一遍门店库存</h2>
+          <p>从商品列表进库存，再按目标门店核对每个规格的件数。</p>
+        </div>
+        <ol class="stock-steps">
+          <li>
+            <h3>从商品行打开库存</h3>
+            <p>在商品列表点所在行的「库存」，右侧会打开库存面板。</p>
+          </li>
+          <li>
+            <h3>选门店，看各规格件数</h3>
+            <p>表格会读取该门店的库存。换店后若缺少某个 SKU 的返回记录，页面会保留该行原先的显示值。</p>
+          </li>
+          <li>
+            <h3>核对后，再改测试数据</h3>
+            <p>先核对门店和各规格数量。保存成功后，界面会重新查询该门店的库存。</p>
+          </li>
+        </ol>
+        <p class="stock-links">
+          <a href="#modules">接着看后台源码导览 <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/blob/main/src/api/product/SKUStock.ts">查看库存请求代码 <span aria-hidden="true">↗</span></a>
+        </p>
       </div>
     </section>
 
@@ -86,9 +115,19 @@
       <div class="frame run-layout">
         <div>
           <h2 id="run-title">在本机查看前端</h2>
-          <p>用项目 README 的命令安装依赖并启动 Vite。需要登录或查看业务数据时，使用有权访问的测试接口和测试账号。</p>
+          <p>先按 README 配好授权测试接口，再启动 Vite。用新的无痕窗口和测试账号登录，检查菜单及业务页面。</p>
         </div>
         <a class="primary" href="https://github.com/HuaHua-Technophile/WangKangTangAdmin/blob/main/README.md#在本机运行">查看运行说明 <span aria-hidden="true">↗</span></a>
+        <div class="run-answers" aria-label="测试环境常见问题">
+          <details>
+            <summary>换了测试接口，为什么要重新开窗口？</summary>
+            <p>登录状态会留在浏览器本地。切换环境后，重启 Vite 并用新的无痕会话，避免把旧会话带入测试环境。</p>
+          </details>
+          <details>
+            <summary>登录后，为什么菜单还是空的？</summary>
+            <p>在浏览器「网络」面板核对请求地址，再检查测试账号的菜单权限和接口返回的路由数据。</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>
