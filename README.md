@@ -1,6 +1,7 @@
 <a name="旺康堂后台管理端"></a>
+<a name="-旺康堂后台管理端"></a>
 
-# 🏬 旺康堂后台管理端
+# 🏬 旺康堂管理端
 
 <p align="center">
   <img src="docs/showcase/banner.jpg" width="960" alt="旺康堂后台管理端封面，桌面放着门店资料索引卡和夹板">
@@ -8,9 +9,9 @@
 
 **选定门店，再核对同一件商品的各个规格。** 旺康堂的管理前端覆盖商品、门店及小程序的公告和资质配置，使用 Vue 3、TypeScript、Vite 和 Element Plus。
 
-[📦 查门店库存](#走一遍门店库存) · [🧪 对照两家门店](#用两家测试门店核对库存)
+[📦 查库存](#走一遍门店库存) · [🧪 对照门店](#用两家测试门店核对库存)
 
-[项目介绍](https://huahua-technophile.github.io/WangKangTangAdmin/) · [🧰 本机运行](#在本机运行) · [配套小程序](https://github.com/HuaHua-Technophile/WangKangTang)
+[项目页](https://huahua-technophile.github.io/WangKangTangAdmin/) · [🧰 运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/WangKangTang)
 
 *封面为生成插图。*
 
