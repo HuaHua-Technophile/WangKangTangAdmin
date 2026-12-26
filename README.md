@@ -1,21 +1,34 @@
-<a name="旺康堂后台管理端"></a>
-<a name="-旺康堂后台管理端"></a>
-
-# 🏬 旺康堂管理端
-
 <p align="center">
   <img src="docs/showcase/banner.jpg" width="960" alt="旺康堂后台管理端封面，桌面放着门店资料索引卡和夹板">
 </p>
 
+<h1 align="center"><a name="旺康堂后台管理端"></a><a name="-旺康堂后台管理端"></a><a name="-旺康堂管理端"></a>🏬 旺康堂管理端</h1>
+
+<div align="center">
+  <a href="#guide-4"><img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-6252ac?style=flat-square"></a>
+  <a href="#guide-5"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-087c90?style=flat-square"></a>
+  <a href="#guide-1"><img alt="门店库存" src="https://img.shields.io/badge/%E9%97%A8%E5%BA%97%E5%BA%93%E5%AD%98-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
+
 **选定门店，再核对同一件商品的各个规格。** 旺康堂的管理前端覆盖商品、门店及小程序的公告和资质配置，使用 Vue 3、TypeScript、Vite 和 Element Plus。
 
-[📦 查库存](#走一遍门店库存) · [🧪 对照门店](#用两家测试门店核对库存)
+<div align="center">
 
-[项目页](https://huahua-technophile.github.io/WangKangTangAdmin/) · [🧰 运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/WangKangTang)
+[📦 查库存](#走一遍门店库存) · [🧪 对照门店](#用两家测试门店核对库存)<br>[项目页](https://huahua-technophile.github.io/WangKangTangAdmin/) · [🧰 运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/WangKangTang)
+
+</div>
+
+</td></tr>
+</table>
 
 *封面为生成插图。*
 
 <a name="走一遍门店库存"></a>
+
+<a name="guide-1"></a>
 
 ## 📦 走一遍门店库存
 
@@ -59,6 +72,8 @@
 
 <a name="在本机运行"></a>
 
+<a name="guide-4"></a>
+
 ## 🧰 在本机运行
 
 建议使用 Node.js 22 和 pnpm 9。在启动 Vite 之前，将本机 `.env.development.local` 里的 `VITE_APP_API_BASE_URL` 指向有权限的测试后端，准备测试账号。配置文件留在本机。登录、菜单和业务数据都由后端接口提供。
@@ -77,6 +92,8 @@ pnpm dev
 `pnpm build` 会先运行 TypeScript 检查，再用 Vite 生成产物。已用 Node.js 22.23.2 和 pnpm 9.15.9 在隔离副本完成构建。需要打开构建产物时，请先核对构建所用的接口配置。默认构建使用生产模式，不会读取 `.env.development.local`，`pnpm preview` 也不会重新应用开发配置。
 
 <a name="读源码从哪里开始"></a>
+
+<a name="guide-5"></a>
 
 ## 🧩 读源码从哪里开始
 
