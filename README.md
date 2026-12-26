@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/showcase/banner.jpg" width="960" alt="旺康堂后台管理端封面，桌面放着门店资料索引卡和夹板">
+  <img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTangAdmin@main/docs/showcase/banner.jpg" width="960" alt="旺康堂后台管理端封面，桌面放着门店资料索引卡和夹板">
 </p>
 
 <h1 align="center"><a name="旺康堂后台管理端"></a><a name="-旺康堂后台管理端"></a><a name="-旺康堂管理端"></a>🏬 旺康堂管理端</h1>
