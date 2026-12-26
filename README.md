@@ -10,10 +10,11 @@
   <a href="#guide-1"><img alt="门店库存" src="https://img.shields.io/badge/%E9%97%A8%E5%BA%97%E5%BA%93%E5%AD%98-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
 **选定门店，再核对同一件商品的各个规格。** 旺康堂的管理前端覆盖商品、门店及小程序的公告和资质配置，使用 Vue 3、TypeScript、Vite 和 Element Plus。
+
+</div>
 
 <div align="center">
 
@@ -21,10 +22,11 @@
 
 </div>
 
-</td></tr>
-</table>
+<div align="center">
 
 *封面为生成插图。*
+
+</div>
 
 <a name="走一遍门店库存"></a>
 
@@ -32,9 +34,17 @@
 
 ## 📦 走一遍门店库存
 
-[![旺康堂管理端门店库存检查图，从商品打开库存，选择目标门店并核对 SKU，保存后重新查询两家门店](docs/showcase/inventory-flow.jpg)](docs/showcase/inventory-flow.jpg)
+<div align="center">
+
+[![旺康堂管理端门店库存检查图，从商品打开库存，选择目标门店并核对 SKU，保存后重新查询两家门店](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTangAdmin@main/docs/showcase/inventory-flow.jpg)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTangAdmin@main/docs/showcase/inventory-flow.jpg)
+
+</div>
+
+<div align="center">
 
 *按现有实现绘制的库存检查图，点开可看大图。*
+
+</div>
 
 1. 登录测试后台，在商品列表找到测试商品，点击所在行的「库存」。
 2. 在右侧抽屉选择门店。页面按 SKU 读取该店的库存，表格同时显示规格、价格与件数。
@@ -48,9 +58,17 @@
 
 ## 🧪 用两家测试门店核对库存
 
-[![两家虚构门店的库存核对示意。门店 B 只返回小规格的 5 件，大规格会暂留门店 A 的 8 件。](docs/showcase/inventory-check.png)](docs/showcase/inventory-check.png)
+<div align="center">
+
+[![两家虚构门店的库存核对示意。门店 B 只返回小规格的 5 件，大规格会暂留门店 A 的 8 件。](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTangAdmin@main/docs/showcase/inventory-check.png)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTangAdmin@main/docs/showcase/inventory-check.png)
+
+</div>
+
+<div align="center">
 
 *上图用虚构库存复现缺行时遇到的问题。门店 A 的两个规格是 12 和 8 件，门店 B 只返回 5 件。切换后仍显示的 8 件不能用来判断门店 B 的库存。*
+
+</div>
 
 准备门店 A、B 和同一款测试商品的两个规格。先在 A 核对这两个规格的数量，再切到 B，比较接口返回的 SKU 标识和库存列。只有两个规格都属于 B 时才做保存测试。改动一个规格后重新打开弹窗，分别核对两家门店的库存，确认另一家没有被改动。
 
